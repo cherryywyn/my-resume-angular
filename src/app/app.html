@@ -16,6 +16,11 @@
         <label><input type="radio" name="language" value="ms" [checked]="pref.language() === 'ms'"
                       (change)="pref.language.set('ms')" aria-label="Bahasa Melayu"><span lang="ms">BM</span></label>
       </fieldset>
+      <select id="theme" [attr.aria-label]="pref.text('Colour theme', 'Tema warna')" [(ngModel)]="pref.theme">
+        <option value="auto">Auto</option>
+        <option value="light">{{ pref.text('Light', 'Cerah') }}</option>
+        <option value="dark">{{ pref.text('Dark', 'Gelap') }}</option>
+      </select>
     </div>
   </div>
 </header>

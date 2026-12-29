@@ -270,3 +270,25 @@ main, footer { overflow-wrap: anywhere; }
   header .bar { justify-content: center; }
 }
 }
+@media screen and (prefers-color-scheme: dark) {
+  :root[data-theme="auto"] {
+    color-scheme: dark;
+    --paper: #201b1d;
+    --ink: #faf8f5;
+    --wine: #f6bbca;
+    --rule: rgb(250 248 245 / 32%);
+    --spread: #531c2c;
+    --spread-text: #faf8f5;
+  }
+}
+@media screen {
+  :root[data-theme="dark"] {
+    color-scheme: dark;
+    --paper: #201b1d;
+    --ink: #faf8f5;
+    --wine: #f6bbca;
+    --rule: rgb(250 248 245 / 32%);
+    --spread: #531c2c;
+    --spread-text: #faf8f5;
+  }
+}

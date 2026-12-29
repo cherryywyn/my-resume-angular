@@ -56,3 +56,16 @@ details[open] summary { padding-bottom: .15rem; }
   .honour { grid-template-columns: 1fr; gap: 1.25rem; }
 }
 }
+
+@layer pages {
+.campus h3 + ul { margin-top: 1rem; }
+.campus li + li { margin-top: .85rem; }
+.campus p + h3 { margin-top: 1.7rem; }
+.roles div { margin-block: 1rem; padding-left: 1rem; border-left: 2px solid var(--rule); }
+.roles dd { margin-top: .6rem; }
+.roles strong { display: block; }
+.campus-story .scene { margin-top: 1.5rem; }
+@media (max-width: 48rem) {
+  .campus-story .scene { max-width: 31rem; }
+}
+}

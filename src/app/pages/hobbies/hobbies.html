@@ -1,1 +1,12 @@
-<h1>Hobbies</h1>
+<section class="journal">
+  <div>
+    <p class="label">{{ pref.text('Personal journal / Hobbies', 'Jurnal peribadi / Hobi') }}</p>
+    <h1>{{ pref.text('Beyond', 'Di Sebalik') }} <span>{{ pref.text('the Resume', 'Resume') }}</span></h1>
+    <p class="intro">{{ pref.text('I like the small adjustments that come with being somewhere new. I slow down to read signs, listen to the way people speak and look a little longer at what surrounds me.', 'Di tempat baharu, saya suka memperlahankan langkah untuk membaca papan tanda, mendengar cara orang bertutur dan memerhatikan suasana di sekeliling saya.') }}</p>
+  </div>
+  <figure>
+    <img src="assets/journal/sea.jpg" width="1152" height="2048" fetchpriority="high" [alt]="pref.text('Looking out from a railing over turquoise water towards a boat', 'Pemandangan bot di laut biru kehijauan dari tepi pagar')" />
+    <figcaption>{{ pref.text('A quiet moment by the water.', 'Sejenak menikmati ketenangan di tepi laut.') }}</figcaption>
+  </figure>
+</section>
+<a class="next" routerLink="/contact">{{ pref.text('Get in touch →', 'Hubungi saya →') }}</a>

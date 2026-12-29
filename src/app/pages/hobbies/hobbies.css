@@ -1,1 +1,15 @@
 :host { display: block; }
+
+@layer pages {
+.journal, .story, .dive {
+  display: grid;
+  grid-template-columns: 4fr 5fr;
+  align-items: center;
+  gap: 2rem 6%;
+}
+.journal img, .story img, .dive img { width: 100%; height: auto; }
+.story, .dive { margin-top: var(--space); }
+.journal { grid-template-columns: 1.35fr 1fr; }
+.journal figure { max-width: 23rem; justify-self: center; }
+.next { font: italic 1.75rem var(--serif); }
+}

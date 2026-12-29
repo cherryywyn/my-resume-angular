@@ -14,3 +14,28 @@
 .results div { border-left: 2px solid var(--wine); padding-left: 1rem; }
 .results dd { font: 1.6rem var(--serif); color: var(--wine); }
 }
+
+@layer pages {
+.projects { border-top: 1px solid var(--rule); padding-block: var(--space); }
+.projects article {
+  display: grid;
+  grid-template-columns: 35% 1fr;
+  gap: 6%;
+  margin-top: 2rem;
+}
+article + article { border-top: 1px solid var(--rule); padding-top: 2rem; }
+article > p, article div > p:first-child { margin: 0; }
+.feature { background: var(--wine); color: var(--paper); padding: clamp(1.3rem, 4vw, 3rem); }
+.feature :is(h3, a, .label) { color: inherit; }
+.feature h3 { font-size: clamp(3rem, 6vw, 5rem); margin-bottom: 1rem; }
+.feature h4 { font: italic 1.8rem/1.15 var(--serif); margin: 0; }
+details { margin-top: 1.1rem; border-top: 1px solid var(--rule); }
+.feature details { border-color: rgb(250 248 245 / 45%); }
+summary { cursor: pointer; padding: .65rem 0; font-weight: 600; color: var(--wine); }
+.feature summary { color: inherit; }
+summary:hover { text-decoration: underline; text-underline-offset: .23em; }
+details[open] summary { padding-bottom: .15rem; }
+.feature .scene { align-self: center; }
+.feature h4 { margin-top: .6rem; }
+.feature details .scene { margin-top: 1rem; }
+}

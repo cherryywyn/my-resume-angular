@@ -40,3 +40,32 @@
     <li><strong>{{ pref.text('Communication', 'Komunikasi') }}</strong> {{ pref.text('Public speaking, debating, presenting research and moderating academic and cultural events.', 'Pengucapan awam, perbahasan, pembentangan penyelidikan serta pengendalian program akademik dan kebudayaan.') }}</li>
   </ul>
 </section>
+<section class="projects" id="work" tabindex="-1">
+  <p class="label">03 / Portfolio</p>
+  <h2>{{ pref.text('Selected projects', 'Projek pilihan') }}</h2>
+  <article class="feature">
+    <figure class="scene">
+        <img src="assets/stories/kiase-booth.webp" srcset="assets/stories/kiase-booth-small.webp 420w, assets/stories/kiase-booth.webp 1040w" sizes="(max-width: 600px) 88vw, 430px" width="1040" height="1849" loading="lazy" [alt]="pref.text('Amani presenting her bilingual KIASE display', 'Amani mempersembahkan bahan dwibahasa KIASE')" />
+      </figure>
+    <div>
+      <p class="label">{{ pref.text('Final-year project', 'Projek tahun akhir') }}</p>
+      <h3>KIASE</h3>
+      <h4>{{ pref.text('Learning proverbs in two languages', 'Mempelajari peribahasa dalam dua bahasa') }}</h4>
+      <p>{{ pref.text('Word-for-word translations can miss the point of a proverb. I built a Python and Streamlit website where pupils in Years 4–6 can compare Malay proverbs from KSSR textbooks with their meanings and English equivalents.', 'Terjemahan kata demi kata tidak semestinya menyampaikan maksud peribahasa. Saya menggunakan Python dan Streamlit untuk membina laman yang membolehkan murid Tahun 4 hingga 6 membandingkan peribahasa Melayu daripada buku teks KSSR dengan maksud dan padanan bahasa Inggerisnya.') }}</p>
+      <p><a href="https://kiase-edu.streamlit.app/">{{ pref.text('Explore KIASE', 'Terokai KIASE') }} &#8599;</a></p>
+      <details>
+        <summary>{{ pref.text('An example and the testing process', 'Contoh dan proses pengujian') }}</summary>
+        @if (pref.language() === 'en') {
+        <p><em lang="ms">Sediakan payung sebelum hujan</em> literally means to prepare an umbrella before it rains. Its English equivalent, <em>Prevention is better than cure</em>, conveys the same advice to act before trouble arises.</p>
+      } @else {
+        <p><em>Sediakan payung sebelum hujan</em> mengingatkan kita supaya bersedia sebelum ditimpa kesusahan. Padanannya dalam bahasa Inggeris, <em lang="en">Prevention is better than cure</em>, turut menekankan pentingnya mengambil langkah awal.</p>
+      }
+        <figure class="scene">
+        <img src="assets/stories/kiase-demo.webp" srcset="assets/stories/kiase-demo-small.webp 420w, assets/stories/kiase-demo.webp 760w" sizes="(max-width: 600px) 88vw, 430px" width="760" height="460" loading="lazy" [alt]="pref.text('A visitor trying KIASE on the exhibition laptop', 'Pengunjung mencuba KIASE pada komputer riba')" />
+        <figcaption>{{ pref.text('A visitor tries the site at the exhibition.', 'Seorang pengunjung mencuba laman KIASE semasa pameran.') }}</figcaption>
+      </figure>
+        <p>{{ pref.text('At the exhibition I demonstrated the website to visitors. Separately, five teachers from two primary schools tested KIASE. I used their feedback to refine the interface.', 'Saya menunjukkan cara menggunakan laman ini kepada pengunjung pameran. Dalam sesi berasingan, lima guru dari dua sekolah rendah menguji KIASE. Saya menambah baik antara muka berdasarkan maklum balas mereka.') }}</p>
+      </details>
+    </div>
+  </article>
+</section>

@@ -1,13 +1,22 @@
-<a class="skip" [routerLink]="[]" fragment="main">Skip to content</a>
+<a class="skip" [routerLink]="[]" fragment="main">{{ pref.text('Skip to content', 'Langkau ke kandungan') }}</a>
 <header>
   <div class="wrap bar">
     <a class="brand" routerLink="/"><img src="assets/favicon.svg" alt="" width="40" height="40"> Amani Syakirah</a>
-    <nav aria-label="Main">
+    <nav [attr.aria-label]="pref.text('Main', 'Utama')">
       @for (page of pages; track page.path) {
         <a [routerLink]="page.path" routerLinkActive="active" ariaCurrentWhenActive="page"
-           [routerLinkActiveOptions]="{ paths: 'exact', queryParams: 'ignored', fragment: 'ignored', matrixParams: 'ignored' }">{{ page.en }}</a>
+           [routerLinkActiveOptions]="{ paths: 'exact', queryParams: 'ignored', fragment: 'ignored', matrixParams: 'ignored' }">{{ page[pref.language()] }}</a>
       }
     </nav>
+    <div class="preferences">
+      <fieldset>
+        <legend class="announcement">{{ pref.text('Language', 'Bahasa') }}</legend>
+        <label><input type="radio" name="language" value="en" [checked]="pref.language() === 'en'"
+                      (change)="pref.language.set('en')" aria-label="English"><span lang="en">EN</span></label>
+        <label><input type="radio" name="language" value="ms" [checked]="pref.language() === 'ms'"
+                      (change)="pref.language.set('ms')" aria-label="Bahasa Melayu"><span lang="ms">BM</span></label>
+      </fieldset>
+    </div>
   </div>
 </header>
 <main class="wrap" id="main" tabindex="-1">
@@ -17,6 +26,6 @@
   <div class="wrap bar">
     <span>Amani Syakirah</span>
     <a [href]="'mailto:' + email">{{ email }}</a>
-    <a [routerLink]="[]" fragment="top">Back to top ↑</a>
+    <a [routerLink]="[]" fragment="top">{{ pref.text('Back to top ↑', 'Kembali ke atas ↑') }}</a>
   </div>
 </footer>

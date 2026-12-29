@@ -1,4 +1,5 @@
-import { Component } from '@angular/core';
+import { Preferences } from './preferences';
+import { Component, inject } from '@angular/core';
 import { RouterLink, RouterLinkActive, RouterOutlet } from '@angular/router';
 
 @Component({
@@ -8,6 +9,7 @@ import { RouterLink, RouterLinkActive, RouterOutlet } from '@angular/router';
   styleUrl: './app.css',
 })
 export class App {
+  readonly pref = inject(Preferences);
   readonly pages = [
     { path: '/', en: 'Home', ms: 'Utama' },
     { path: '/hobbies', en: 'Hobbies', ms: 'Hobi' },

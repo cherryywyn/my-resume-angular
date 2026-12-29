@@ -292,3 +292,73 @@ main, footer { overflow-wrap: anywhere; }
     --spread-text: #faf8f5;
   }
 }
+
+@layer print {
+@media print {
+  @page { size: A4; margin: 14mm; }
+  body { font: 10.5pt/1.25 Arial, sans-serif; background: white; }
+  header, .skip, .portrait, .actions, .button, .next, footer a:last-child { display: none; }
+  .wrap { width: 100%; padding: 0; }
+  .profile, .row, .contact, .projects article, .feature, footer .bar {
+    display: block;
+    padding: 0;
+    margin: 0;
+  }
+  .row, .projects, .projects article { margin-top: 6pt; padding: 4pt 0 0; }
+  .profile :is(h1, .label) { max-width: none; }
+  h1, .profile h1 { font-size: 24pt; }
+  h1 span { display: inline; }
+  .row h2, h2 { font-size: 17pt; margin-bottom: 6pt; }
+  h3, .feature h3, .feature h4, .skills strong { font-size: 13pt; margin-bottom: 3pt; }
+  .intro, .dates, .label, .profile .intro { font-size: 10pt; margin: 4pt 0; }
+  .results, .timeline, .timeline p + h3, .skills li + li { margin-block: 5pt; }
+  p, .campus li + li, .campus h3 + ul, .campus p + h3, .timeline p + h3 { margin-top: 4pt; }
+  .timeline li + li { padding-top: 4pt; }
+  .row > div > .label, .projects > .label, .timeline .label::before { display: none; }
+  .results dd { font-size: 13pt; }
+  .results dt, footer { font-size: 10pt; }
+  .timeline li { position: static; border: none; padding-left: 0; }
+  article, li, .profile, .results { break-inside: avoid; }
+  h2, h3, .label { break-after: avoid; }
+  .feature, .panel, footer, .dive { background: white; color: var(--ink); }
+  a[href^="https"]::after { content: " (" attr(href) ")"; font: 10pt Arial, sans-serif; }
+  footer { margin-top: 12pt; border-top: 1px solid; }
+  footer .bar > span { font-size: 12pt; margin-right: 1rem; }
+}
+@media print {
+  .highlights { padding: 4pt 0; }
+  .highlights h2, .signature { display: none; }
+  .highlights ul { display: flex; margin: 0; }
+  .highlights a, .highlights p { font: 10pt Arial, sans-serif; margin: 0; }
+}
+@media print { details:not([open]) { display: none; } }
+@media print {
+  .roles div, .roles dd { margin-block: 3pt; }
+  .roles strong { display: inline; margin-right: .6em; }
+}
+@media print { .atlas { display: none; } }
+@media print { .places { display: none; } }
+@media print { .scene { display: none; } }
+@media print {
+  .honour { display: block; color: inherit; background: none; padding: 8pt 0 0; }
+  .honour .label { display: none; }
+}
+@media print { .pair, .note { display: none; } }
+@media print {
+  @page { margin: 12mm; }
+  .intro { max-width: none; }
+  .profile h1 > span { display: inline; }
+  .roles dt, .roles dd, .roles strong { display: inline; }
+  .roles div, .campus li + li { margin: 3pt 0; }
+  .roles dd::before { content: " / "; }
+  .campus br { display: none; }
+  .campus strong { margin-right: 4pt; }
+  .results { margin: 3pt 0; }
+  .results dt, .results dd { display: inline; font-size: 10pt; }
+  .results dd { margin-left: 4pt; }
+  .feature h3, .feature h4 { display: inline; margin-right: 6pt; }
+  .timeline .label { margin-bottom: 2pt; }
+  .timeline h3 { margin: 2pt 0; }
+  .timeline p, .roles div { text-wrap: wrap; }
+}
+}

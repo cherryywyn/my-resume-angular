@@ -51,4 +51,23 @@
     <p>{{ pref.text('Snorkelling changes how I look at the sea. From the shore I take in the whole view. Once I put on a mask, my attention shifts to the small movements just below the surface.', 'Bersnorkel mengubah cara saya melihat laut. Dari pantai, saya menikmati seluruh pemandangan. Apabila memakai topeng, saya mula memerhatikan gerakan kecil di bawah permukaan air.') }}</p>
   </div>
 </section>
+<section class="food">
+  <div>
+    <p class="label">{{ pref.text('03 / Food', '03 / Makanan') }}</p>
+    <h2>{{ pref.text('A shared table', 'Makan bersama') }}</h2>
+    <p>{{ pref.text('I like ordering a few dishes to share. Long after I forget the name of a dish, I remember the conversation around it and who wanted the last piece.', 'Saya suka memesan beberapa hidangan untuk dikongsi. Walaupun nama hidangan sudah saya lupa, saya masih ingat perbualan kami dan siapa yang mahu mengambil suapan terakhir.') }}</p>
+  </div>
+  <figure class="feast">
+    <img src="assets/journal/feast.webp" width="2048" height="1152" loading="lazy" [alt]="pref.text('A table filled with sliced meat, fresh greens and side dishes', 'Hirisan daging, sayuran dan lauk di atas meja')" />
+    <figcaption>{{ pref.text('Something for everyone to try.', 'Pelbagai hidangan untuk dicuba bersama.') }}</figcaption>
+  </figure>
+  <figure>
+    <img src="assets/journal/sushi.webp" width="2048" height="1152" loading="lazy" [alt]="pref.text('Plates of sushi beside two bowls of ramen', 'Sushi di sebelah dua mangkuk ramen')" />
+    <figcaption>{{ pref.text('Sushi and ramen, side by side.', 'Sushi dan ramen di meja yang sama.') }}</figcaption>
+  </figure>
+  <figure class="bento">
+    <img src="assets/journal/bento.webp" width="1152" height="2048" loading="lazy" [alt]="pref.text('Overhead view of a bento box, soup and rows of sushi', 'Kotak bento, sup dan sushi dari pandangan atas')" />
+    <figcaption>{{ pref.text('A little of everything in a bento box.', 'Pelbagai rasa dalam satu kotak bento.') }}</figcaption>
+  </figure>
+</section>
 <a class="next" routerLink="/contact">{{ pref.text('Get in touch →', 'Hubungi saya →') }}</a>

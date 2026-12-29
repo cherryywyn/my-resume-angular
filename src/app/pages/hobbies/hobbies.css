@@ -36,3 +36,16 @@
 .dive div { padding: 2rem 10% 2rem 0; }
 .dive :is(.label, h2) { color: inherit; }
 }
+
+@layer pages {
+.food {
+  margin-top: var(--space);
+  display: grid;
+  grid-template-columns: 3fr 2fr;
+  align-items: center;
+  gap: 1.8rem 4%;
+}
+.food div { grid-column: 1 / -1; max-width: 62ch; }
+.food img { width: 100%; }
+.bento { grid-column: 2; grid-row: 2 / 4; }
+}

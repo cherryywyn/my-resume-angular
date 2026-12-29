@@ -8,3 +8,9 @@
 .actions { display: flex; align-items: center; flex-wrap: wrap; gap: 1rem 1.7rem; margin-top: 1.65rem; }
 .dates { font-size: 1.05rem; margin-top: 1.4rem; font-weight: 600; color: var(--wine); }
 }
+
+@layer pages {
+.results { display: flex; gap: 8%; margin-top: 1.4rem; }
+.results div { border-left: 2px solid var(--wine); padding-left: 1rem; }
+.results dd { font: 1.6rem var(--serif); color: var(--wine); }
+}

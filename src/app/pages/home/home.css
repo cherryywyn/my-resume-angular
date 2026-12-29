@@ -1,1 +1,10 @@
 :host { display: block; }
+
+@layer pages {
+.portrait { background: var(--wine); padding: 0 0 1rem 1rem; }
+.portrait img { width: 100%; }
+.signature { font: italic clamp(1.35rem, 2vw, 1.85rem)/1.25 var(--serif); color: var(--wine); }
+.profile .intro { margin-top: .65rem; }
+.actions { display: flex; align-items: center; flex-wrap: wrap; gap: 1rem 1.7rem; margin-top: 1.65rem; }
+.dates { font-size: 1.05rem; margin-top: 1.4rem; font-weight: 600; color: var(--wine); }
+}

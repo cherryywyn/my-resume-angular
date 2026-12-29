@@ -1,1 +1,15 @@
-<h1>Home</h1>
+<section class="profile">
+  <div>
+    <p class="label">{{ pref.text('Linguistics & Information Technology', 'Linguistik dan Teknologi Maklumat') }}</p>
+    <h1>Nur Amani Syakirah <span>binti Abd. Ghani</span></h1>
+    <p class="signature">{{ pref.text('Where language meets technology.', 'Di sinilah bahasa dan teknologi bertemu.') }}</p>
+    <p class="intro">{{ pref.text('I built KIASE to help primary school pupils understand Malay proverbs through English equivalents and everyday examples. At Universiti Utara Malaysia, I bring translation, research and software development together.', 'Saya membangunkan KIASE supaya murid sekolah rendah dapat memahami peribahasa Melayu melalui padanan bahasa Inggeris dan contoh harian. Di Universiti Utara Malaysia, saya menggabungkan terjemahan, penyelidikan dan pembangunan perisian.') }}</p>
+    <p class="dates">{{ pref.text('Internship availability ·', 'Tempoh latihan industri ·') }} <time datetime="2027-03-08">{{ pref.text('8 March 2027', '8 Mac 2027') }}</time> {{ pref.text('to', 'hingga') }} <time datetime="2027-07-08">{{ pref.text('8 July 2027', '8 Julai 2027') }}</time></p>
+    <div class="actions">
+      <a class="secondary" routerLink="/contact">{{ pref.text('Get in Touch', 'Hubungi saya') }} <span aria-hidden="true">&#8599;</span></a>
+    </div>
+  </div>
+  <div class="portrait">
+    <img src="assets/profile/portrait.webp" width="1086" height="1448" fetchpriority="high" [alt]="pref.text('Nur Amani Syakirah wearing a black hijab and blazer', 'Nur Amani Syakirah memakai tudung dan blazer hitam')" />
+  </div>
+</section>

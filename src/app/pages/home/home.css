@@ -112,3 +112,18 @@ details[open] summary { padding-bottom: .15rem; }
 .hanoi { grid-template-columns: 1.32fr 1fr; }
 .timeline .pair { max-width: 37rem; }
 }
+
+@layer pages {
+.atlas { margin: 1.5rem auto 0; max-width: 23rem; color: var(--wine); }
+.atlas svg { display: block; width: 100%; font: 600 17px 'Segoe UI', sans-serif; }
+.land { fill: currentColor; fill-opacity: .12; stroke: currentColor; stroke-opacity: .36; }
+.guide { fill: none; stroke: currentColor; }
+.atlas figcaption { text-align: center; }
+.places { padding: 0; list-style: none; margin-top: 1rem; }
+.places a { display: block; border-top: 1px solid var(--rule); padding-block: .6rem; }
+section:target h2, .timeline h3:target { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .18em; }
+@media screen and (min-width: 64rem) and (min-height: 820px) {
+  #mobility > div:first-child { position: sticky; top: 1.5rem; align-self: start; }
+}
+.atlas .land { stroke-width: 1.4; }
+}

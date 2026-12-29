@@ -143,6 +143,30 @@
   <div>
     <p class="label">{{ pref.text('05 / Mobility', '05 / Mobiliti') }}</p>
     <h2>{{ pref.text('International experience', 'Pengalaman antarabangsa') }}</h2>
+    <figure class="atlas">
+      <svg viewBox="0 0 340 408" role="img" aria-labelledby="map-title map-description">
+        <title id="map-title">{{ pref.text('Southeast Asia', 'Asia Tenggara') }}</title>
+        <desc id="map-description">{{ pref.text('Hanoi, Singapore, Jatinangor and Cirebon', 'Hanoi, Singapura, Jatinangor dan Cirebon') }}</desc>
+        <path class="land" d="M8 0H189L168 25 147 37 140 48 160 75 180 96 192 123 192 142 167 159 140 177 135 156 121 151 102 131 84 131 78 111 71 119 68 144 57 164 60 187 78 206 92 213 96 232 115 255 110 263 84 246 73 220 57 204 40 169 51 141 48 103 37 84 14 90 1 62Z
+          M4 211L28 224 60 260 81 268 104 301 137 321 129 343 109 335 78 307 48 274 25 252Z
+          M134 344L153 346 162 341 177 350 198 350 216 357 239 358 253 371 226 369 206 372 174 363 148 361 131 354Z
+          M182 268L200 253 214 259 240 240 264 230 285 206 306 194 329 213 304 216 320 229 292 263 281 282 269 317 236 309 213 311 190 299Z"/>
+        <path class="guide" d="M141 34H216M113 261H26M165 356L142 383H22M176 353L193 398H311"/>
+        <g fill="currentColor">
+          <circle cx="141" cy="34" r="4"/><circle cx="113" cy="261" r="4"/>
+          <circle cx="165" cy="356" r="4"/><circle cx="176" cy="353" r="4"/>
+          <text x="222" y="39">Hanoi</text>
+          <text x="18" y="284">{{ pref.text('Singapore', 'Singapura') }}</text>
+          <text x="23" y="403">Jatinangor</text><text x="223" y="392">Cirebon</text>
+        </g>
+      </svg>
+      <figcaption>{{ pref.text('Southeast Asia · schematic map', 'Asia Tenggara · peta skematik') }}</figcaption>
+    </figure>
+    <ul class="places">
+      @for (place of places; track place.id) {
+        <li><a routerLink="/" [fragment]="place.id">{{ place[pref.language()] }}</a></li>
+      }
+    </ul>
   </div>
   <div>
     <ol class="timeline">

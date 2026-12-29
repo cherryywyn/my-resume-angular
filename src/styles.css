@@ -1,4 +1,4 @@
-@layer foundation, pages, responsive, print;
+@layer foundation, pages, palette, responsive, print;
 
 @layer foundation {
 :root {
@@ -160,12 +160,6 @@ main, footer { overflow-wrap: anywhere; }
   clip-path: inset(50%);
 }
 
-@media screen {
-  .panel, .feature, .dive, footer, .portrait {
-    color: var(--spread-text, var(--paper));
-    background: var(--spread, var(--wine));
-  }
-}
 .preferences fieldset { display: flex; margin: 0; padding: 0; border: none; }
 .preferences label { position: relative; display: grid; place-items: center; min-width: 44px; }
 .preferences input { position: absolute; inset: 0; margin: 0; opacity: 0; cursor: pointer; }
@@ -360,5 +354,14 @@ main, footer { overflow-wrap: anywhere; }
   .timeline .label { margin-bottom: 2pt; }
   .timeline h3 { margin: 2pt 0; }
   .timeline p, .roles div { text-wrap: wrap; }
+}
+}
+
+@layer palette {
+@media screen {
+  .panel, .feature, .dive, footer, .portrait {
+    color: var(--spread-text, var(--paper));
+    background: var(--spread, var(--wine));
+  }
 }
 }

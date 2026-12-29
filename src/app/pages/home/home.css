@@ -127,3 +127,27 @@ section:target h2, .timeline h3:target { text-decoration: underline; text-decora
 }
 .atlas .land { stroke-width: 1.4; }
 }
+
+@layer pages {
+.highlights { border-top: 2px solid var(--wine); padding-block: 1.7rem 2.2rem; }
+.highlights h2 { font: 650 .85rem 'Segoe UI', sans-serif; text-transform: uppercase; letter-spacing: .12em; }
+.highlights ul {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  list-style: none;
+  margin-top: 1.25rem;
+  padding: 0;
+  gap: 1rem;
+}
+.highlights li + li { border-left: 1px solid var(--rule); padding-left: 1.6rem; }
+.highlights a { font: 1.75rem var(--serif); text-decoration: none; }
+.highlights p { font-size: 1rem; margin-top: .4rem; }
+@media (max-width: 48rem) {
+  .highlights ul { grid-template-columns: 1fr; }
+  .highlights li + li { border: none; padding: 0; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .highlights a, .places a { transition: text-underline-offset .2s ease; }
+  .highlights a:hover, .places a:hover { text-underline-offset: .38em; }
+}
+}

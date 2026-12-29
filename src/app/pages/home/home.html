@@ -14,6 +14,14 @@
     <img src="assets/profile/portrait.webp" width="1086" height="1448" fetchpriority="high" [alt]="pref.text('Nur Amani Syakirah wearing a black hijab and blazer', 'Nur Amani Syakirah memakai tudung dan blazer hitam')" />
   </div>
 </section>
+<section class="highlights">
+  <h2>{{ pref.text('Professional highlights', 'Sorotan profesional') }}</h2>
+  <ul>
+    <li><a routerLink="/" fragment="education">3.61 / 4.00</a><p>{{ pref.text('CGPA at UUM', 'PNGK di UUM') }}</p></li>
+    <li><a routerLink="/" fragment="mobility">{{ pref.text('4 universities', '4 universiti') }}</a><p>{{ pref.text('Across three host countries', 'Di tiga negara tuan rumah') }}</p></li>
+    <li><a routerLink="/" fragment="mapping">4,526</a><p>{{ pref.text('Healthcare records analysed', 'Rekod kesihatan yang dianalisis') }}</p></li>
+  </ul>
+</section>
 <section class="row" id="education" tabindex="-1">
   <div>
     <p class="label">{{ pref.text('01 / Background', '01 / Latar belakang') }}</p>

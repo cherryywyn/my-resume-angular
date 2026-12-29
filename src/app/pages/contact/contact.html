@@ -12,6 +12,15 @@
     </dl>
     <a class="button" href="assets/documents/Amani-Resume.pdf" download="Amani-Resume.pdf">{{ pref.text('Download Resume', 'Muat turun resume') }} <span aria-hidden="true">&#8595;</span></a>
   </div>
+  <div class="panel">
+    <h2>{{ pref.text('Contact details', 'Maklumat hubungan') }}</h2>
+    @for (link of links; track link.href) {
+      <a [href]="link.href">
+        <span>{{ pref.text(link.label, link.malayLabel ?? link.label) }}</span>
+        {{ pref.text(link.detail, link.malayDetail ?? link.detail) }}
+      </a>
+    }
+  </div>
 </section>
 <section class="row">
   <h2>{{ pref.text('Areas of interest', 'Bidang minat') }}</h2>

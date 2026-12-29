@@ -102,3 +102,13 @@ details[open] summary { padding-bottom: .15rem; }
   .exchange .scene { width: min(100%, 21rem); justify-self: center; }
 }
 }
+
+@layer pages {
+@media screen {
+  .pair { display: grid; gap: .85rem; margin-top: 1.25rem; align-items: center; }
+  .singapore { grid-template-columns: 1fr 1.7fr; }
+  .note { font: italic 1.15rem/1.45 var(--serif); }
+}
+.hanoi { grid-template-columns: 1.32fr 1fr; }
+.timeline .pair { max-width: 37rem; }
+}

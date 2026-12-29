@@ -28,3 +28,11 @@
   .essay figure:first-child { grid-column: 1/-1; }
 }
 }
+
+@layer pages {
+.dive { grid-template-columns: 1fr 1.6fr; }
+.dive div { max-width: 31rem; }
+.dive { background: var(--wine); color: var(--paper); }
+.dive div { padding: 2rem 10% 2rem 0; }
+.dive :is(.label, h2) { color: inherit; }
+}

@@ -29,9 +29,16 @@ export class App {
         : this.pref.text('Linguistics & IT Portfolio', 'Portfolio Linguistik dan Teknologi Maklumat');
       this.document.title = title + ' | Amani Syakirah';
     });
+    // Leave the skip link first in the tab order on initial load.
+    let firstVisit = true;
     effect(() => {
       const url = this.navigation()?.urlAfterRedirects;
-      if (url && !url.includes('#')) {
+      if (!url) return;
+      if (firstVisit) {
+        firstVisit = false;
+        return;
+      }
+      if (!url.includes('#')) {
         this.document.getElementById('main')?.focus({ preventScroll: true });
       }
     });

@@ -12,9 +12,9 @@
       <fieldset>
         <legend class="announcement">{{ pref.text('Language', 'Bahasa') }}</legend>
         <label><input type="radio" name="language" value="en" [checked]="pref.language() === 'en'"
-                      (change)="pref.language.set('en')" aria-label="English"><span lang="en">EN</span></label>
+                      (change)="pref.language.set('en')" lang="en" aria-label="English"><span lang="en">EN</span></label>
         <label><input type="radio" name="language" value="ms" [checked]="pref.language() === 'ms'"
-                      (change)="pref.language.set('ms')" aria-label="Bahasa Melayu"><span lang="ms">BM</span></label>
+                      (change)="pref.language.set('ms')" lang="ms" aria-label="Bahasa Melayu"><span lang="ms">BM</span></label>
       </fieldset>
       <select id="theme" [attr.aria-label]="pref.text('Colour theme', 'Tema warna')" [(ngModel)]="pref.theme">
         <option value="auto">Auto</option>
